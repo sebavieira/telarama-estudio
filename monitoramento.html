@@ -1,0 +1,154 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relatório de campanha</title><style>body{margin:0}
+.clientPage{background:#f6f5fa;padding:26px 14px;min-height:100vh;color:#231e32;font:14px/1.45 Inter,system-ui,sans-serif;letter-spacing:-.015em}
+.clientPage *{box-sizing:border-box;min-width:0}
+.clientPage .sheet{max-width:1000px;margin:auto;padding:clamp(18px,4vw,48px);border-radius:23px;border:1px solid #e4e1eb;background:white;overflow-wrap:anywhere}
+.clientPage .line{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.clientPage .signature{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.035em}
+.clientPage .signature i{display:inline-grid;place-items:center;border-radius:10px;width:35px;height:35px;background:#603be6;font-weight:650;color:white}
+.clientPage button{font:inherit;font-weight:550;cursor:pointer;padding:10px 17px;border:1px solid #dcd8e3;border-radius:32px;background:white;color:inherit}
+.clientPage button:hover{background:#f4efff}
+.clientPage h1,.clientPage h2,.clientPage p{margin:0}
+.clientPage h1{font-size:clamp(30px,3.6vw,49px);line-height:1.09;letter-spacing:-.046em;font-weight:640;margin:8px 0 12px}
+.clientPage h2{font-size:20px;letter-spacing:-.032em;font-weight:640;margin:25px 0 13px}
+.clientPage small,.clientPage p{font-size:13px;color:#625e70}
+.clientPage .introReport{border-top:1px solid #e8e4ef;margin-top:24px;padding-top:26px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px}
+.clientPage .eyeline{font-weight:650;color:#5d37d1;font-size:12px;letter-spacing:.085em;text-transform:uppercase}
+.clientPage .ring{width:138px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#6542e3 var(--filled),#eeeafa 0)}
+.clientPage .ring div{border-radius:50%;width:84%;height:84%;background:#fff;display:grid;place-content:center;text-align:center}
+.clientPage .ring b{font-size:28px;letter-spacing:-.05em}
+.clientPage .numbers{display:grid;grid-template-columns:repeat(4,1fr);border-radius:15px;padding:20px;background:#f5f2ff;gap:20px;margin:24px 0}
+.clientPage .numbers>div{display:flex;flex-direction:column;justify-content:space-between}
+.clientPage .numbers b{display:block;font-size:clamp(24px,2.3vw,32px);font-weight:620;letter-spacing:-.045em}
+.clientPage .dayChart{display:flex;gap:5px;align-items:end;margin:10px 0 25px;background:repeating-linear-gradient(to top,transparent 0 34px,#eceaf3 34px 35px);height:158px}
+.clientPage .dayChart span{width:100%;height:100%;display:flex;align-items:center;justify-content:end;flex-direction:column;gap:6px;background:transparent;position:relative;outline-offset:1px}
+.clientPage .dayChart i{display:block;background:#b5a3f6;border-radius:5px 5px 0 0;width:78%}
+.clientPage .dayChart span:last-child i,.clientPage .dayChart span:hover i,.clientPage .dayChart span:focus i{background:#5b32dc}
+.clientPage .dayChart small{font-size:11px;background:#fff;width:100%;text-align:center}
+.clientPage .dayChart strong{font-size:11px;font-weight:580}
+.clientPage .records{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.clientPage .rline{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #ebe8ef;padding:13px 0}
+.clientPage .rline small{display:block;margin:2px 0 0}
+.clientPage .rline>b{white-space:nowrap}
+.clientPage .rline b{font-weight:600}
+.clientPage .endReport{margin-top:22px;padding-top:17px;border-top:1px solid #e8e4ef}
+.clientPage .endReport small{font-size:12px}
+.clientPage .muted{font-weight:400}
+.clientPage .detailsReport summary{cursor:pointer;font-weight:600;padding:14px 0}
+.clientPage .detailsReport{margin-top:16px}
+.clientPage table{border-collapse:collapse;width:100%;font-size:13px}
+.clientPage td:last-child,.clientPage th:last-child{text-align:right;white-space:nowrap}
+.clientPage td:first-child small{display:block}
+.clientPage td,.clientPage th{border-top:1px solid #e8e4ef;text-align:left;padding:8px 2px}
+@media(max-width:740px){
+.clientPage{padding:8px}.clientPage .sheet{border-radius:16px;padding:18px}
+.clientPage .records{grid-template-columns:100%;gap:0}.clientPage .ring{width:96px}.clientPage .ring b{font-size:18px}
+.clientPage .ring small{font-size:11px}.clientPage .numbers{grid-template-columns:1fr 1fr;padding:14px;gap:13px}
+.clientPage .dayChart{gap:1px}.clientPage .dayChart strong{display:none}
+.clientPage .dayChart span:is(:focus,:hover) strong{display:block;background:#251d39;color:white;padding:3px 6px;border-radius:6px;z-index:2}
+.clientPage .dayChart small{font-size:10px}.clientPage .dayChart{height:132px}
+.clientPage table,.clientPage td small{font-size:12px}
+.clientPage th:nth-child(2),.clientPage td:nth-child(2){width:65px}
+.clientPage .line{gap:10px}.clientPage .introReport{grid-template-columns:1fr;position:relative}
+.clientPage .introReport h1{min-height:60px}.clientPage .introReport h1,.clientPage .eyeline{padding-right:96px}
+.clientPage .ring{position:absolute;top:25px;right:0}
+}
+@media screen and (max-width:370px){
+.clientPage .sheet{padding:15px}
+.clientPage .introReport h1{font-size:25px;padding-right:85px}
+.clientPage .eyeline{font-size:10px;padding-right:85px}
+.clientPage .ring{width:82px}
+.clientPage .numbers{padding:12px;gap:10px}
+.clientPage .numbers small{font-size:12px}
+}
+@media print{
+@page{size:A4;margin:12mm}
+body{margin:0!important;background:white!important}
+.clientPage{padding:0;background:#fff;min-height:auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.clientPage .sheet{border:0;max-width:none;padding:0}
+.clientPage button,.clientPage .detailsReport:not([open]),.reportTools,.p-relatorio .head,.p-relatorio .back{display:none!important}
+.clientPage h1{font-size:36px}
+.clientPage .records{grid-template-columns:1fr 1fr}
+.clientPage .numbers{grid-template-columns:repeat(4,1fr)}
+.clientPage .dayChart strong{display:block;font-size:10px}
+.clientPage .ring{position:static;width:112px}.clientPage .ring b{font-size:24px}
+.clientPage .introReport{grid-template-columns:1fr auto}.clientPage .introReport h1{min-height:auto;padding:0}
+.clientPage .detailsReport[open] summary{font-size:18px}
+.clientPage .detailsReport[open] summary::marker{content:""}
+.clientPage .rline{padding:9px 0}.clientPage .dayChart{height:136px}.clientPage .detailsReport[open]{break-before:page}
+.clientPage .rline,.clientPage tr{break-inside:avoid}
+}
+</style></head><body><main></main><script>const draw=function renderClientReport(d, withPrint = true) {
+  const escape = (x) =>
+    String(x)
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;');
+  const count = (n) => Number(n).toLocaleString('pt-BR');
+  const ratio = Number(d.done) / Number(d.goal) || 0;
+  const latest = d.screens
+    .map((s) => s.last)
+    .filter(Boolean)
+    .sort()
+    .pop();
+  const locations = new Map();
+  for (const item of d.screens) {
+    const line = locations.get(item.place) || { screens: 0, total: 0 };
+    line.screens++;
+    line.total += Number(item.total);
+    locations.set(item.place, line);
+  }
+  const byPlace = [...locations.entries()]
+    .map(
+      ([name, l]) =>
+        `<div class="rline"><span>${escape(name)}<small>${l.screens} ${l.screens === 1 ? 'tela' : 'telas'}</small></span><b>${count(l.total)}</b></div>`,
+    )
+    .join('');
+  const proofs = d.screens
+    .filter((s) => s.last)
+    .map(
+      (s) =>
+        `<tr><td>${escape(s.name)}<small>${escape(s.place)}</small></td><td>${escape(s.last)}</td><td>${count(s.total)}</td></tr>`,
+    )
+    .join('');
+  const daily = d.daily.map(Number),
+    peak = Math.max(1, ...daily);
+  return `<div class="clientPage"><article class="sheet">
+ <div class="line"><strong class="signature"><i>${escape(d.company.slice(0, 1))}</i>${escape(d.company)}</strong>
+ ${withPrint ? '<button type="button" id="printReport">Imprimir / salvar PDF</button>' : ''}</div>
+ <div class="introReport"><div><div class="eyeline">Relatório de campanha</div><h1>${escape(d.name)}</h1>
+ <p>${escape(d.client)} · ${escape(d.status)}</p><p>${escape(d.dates)} · ${escape(d.window)}</p></div>
+ <div class="ring" style="--filled:${Math.max(0, Math.min(1, ratio)) * 100}%"><div><b>${ratio.toLocaleString('pt-BR', { style: 'percent', maximumFractionDigits: 1 })}</b><small>da meta</small></div></div></div>
+ <div class="numbers">${[
+   ['Exibições', d.done],
+   ['Meta contratada', d.goal],
+   ['Restam', Math.max(d.goal - d.done, 0)],
+   ['Telas previstas', d.screens.length],
+ ]
+   .map(([label, value]) => `<div><small>${label}</small><b>${count(value)}</b></div>`)
+   .join('')}</div>
+ ${
+   daily.length
+     ? `<div class="line"><h2>Exibições por dia</h2><small>1 a 16 dez · último dia parcial</small></div>
+ <div class="dayChart">${daily.map((v, i) => `<span tabindex="0" aria-label="${i + 1} de dezembro, ${count(v)} exibições"><strong>${count(v)}</strong><i style="height:${Math.max(0, (v / peak) * 67)}%"></i><small>${i + 1}</small></span>`).join('')}</div>`
+     : '<p>Sem exibições confirmadas até o momento.</p>'
+ }
+ <div class="records"><div><h2>Exibições por local</h2>${byPlace}</div><div><h2>Conteúdo programado</h2>
+ ${d.assets.map((a) => `<div class="rline"><span>${escape(a)}<small>${count(d.repeat)} ${d.repeat === 1 ? 'inserção' : 'inserções'} por ciclo de 5 min</small></span><b>${count(d.seconds)} s</b></div>`).join('')}
+ ${d.expected != null ? `<div class="rline"><span>Meta proporcional até agora</span><b>${count(d.expected)}</b></div>` : ''}
+ <div class="rline"><span>Última confirmação</span><b>${latest ? '16 dez · ' + escape(latest) : 'Sem registro'}</b></div></div></div>
+ ${proofs ? `<details class="detailsReport"><summary>Registros por tela · ${escape(d.name)}</summary><table><thead><tr><th>Tela e local</th><th>Último registro</th><th>Total</th></tr></thead><tbody>${proofs}</tbody></table></details>` : ''}
+ <div class="endReport line"><small>Atualizado em 16/12/2026 às 14h32 · Horário de Brasília</small><small>Demonstração com dados fictícios</small></div>
+ </article></div>`;
+};
+ function openReport(){
+ try{
+ const key=location.hash.slice(1).replaceAll('-','+').replaceAll('_','/');
+ const bytes=Uint8Array.from(atob(key),x=>x.charCodeAt(0));
+ const data=JSON.parse(new TextDecoder().decode(bytes))
+ document.querySelector('main').innerHTML=draw(data)
+ document.title=data.name+' · Acompanhamento'
+ }catch(e){ document.querySelector('main').textContent='Link de demonstração incompleto. Abra o link gerado para a campanha.' }
+ }
+ window.addEventListener('hashchange',openReport);openReport()
+ document.addEventListener("click",e=>{if(e.target.id==="printReport")window.print()});</script></body></html>
